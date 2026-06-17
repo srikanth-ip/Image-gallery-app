@@ -1,4 +1,4 @@
-# Lumina Gallery
+# Personal Gallery
 
 Personal image gallery — FastAPI backend + HTML/JS frontend.  
 All images are stored in and served directly from **AWS S3**.
